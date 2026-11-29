@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     DURANGO_ODO: 123944.96
   response: 7E80562043B3B1A
+- expected_values:
+    DURANGO_ODO: 125231.104
+  response: 7E80562043B3BB7
