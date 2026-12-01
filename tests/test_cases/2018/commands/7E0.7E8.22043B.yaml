@@ -4,5 +4,5 @@ test_cases:
     DURANGO_ODO: 123928.576
   response: 7E80562043B3B18
 - expected_values:
-    DURANGO_ODO: 125296.64
-  response: 7E80562043B3BBF
+    DURANGO_ODO: 125313.024
+  response: 7E80562043B3BC1
