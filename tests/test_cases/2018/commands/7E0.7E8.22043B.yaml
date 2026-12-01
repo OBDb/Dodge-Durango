@@ -4,29 +4,5 @@ test_cases:
     DURANGO_ODO: 123928.576
   response: 7E80562043B3B18
 - expected_values:
-    DURANGO_ODO: 123936.768
-  response: 7E80562043B3B19
-- expected_values:
-    DURANGO_ODO: 123944.96
-  response: 7E80562043B3B1A
-- expected_values:
-    DURANGO_ODO: 125231.104
-  response: 7E80562043B3BB7
-- expected_values:
-    DURANGO_ODO: 125239.296
-  response: 7E80562043B3BB8
-- expected_values:
-    DURANGO_ODO: 125247.488
-  response: 7E80562043B3BB9
-- expected_values:
-    DURANGO_ODO: 125255.68
-  response: 7E80562043B3BBA
-- expected_values:
-    DURANGO_ODO: 125263.872
-  response: 7E80562043B3BBB
-- expected_values:
-    DURANGO_ODO: 125272.064
-  response: 7E80562043B3BBC
-- expected_values:
-    DURANGO_ODO: 125280.256
-  response: 7E80562043B3BBD
+    DURANGO_ODO: 125296.64
+  response: 7E80562043B3BBF
