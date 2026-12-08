@@ -74,6 +74,14 @@ test_cases:
     4C0212AFF5CA1242422
 - expected_values:
     DURANGO_TP_FL_AC: 38
+    DURANGO_TP_FR_AC: 36
+    DURANGO_TP_RL_AC: 40
+    DURANGO_TP_RR_AC: 44
+  response: |-
+    4C0100962A0A126242C
+    4C02128FF65A126242C
+- expected_values:
+    DURANGO_TP_FL_AC: 38
     DURANGO_TP_FR_AC: 37
     DURANGO_TP_RL_AC: 43
     DURANGO_TP_RR_AC: 36
