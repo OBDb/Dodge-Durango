@@ -21,22 +21,22 @@
 { "hdr": "740", "rax": "4C0", "fcm1": true, "cmd": {"22": "A0F1"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2019, 2020], "from": 2027 },
   "signals": [
     {"id": "DURANGO_TP_FL", "path": "Tires", "fmt": {          "len": 8, "max": 101.49,             "mul": 0.398,             "nullmin": 0, "unit": "psi"     }, "name": "Front left tire pressure",    "suggestedMetric": "frontLeftTirePressure"},
-    {"id": "DURANGO_TT_FL", "path": "Tires", "fmt": {"bix": 8, "len": 8, "max": 205,    "min": -50,               "add": -50, "nullmin": 0, "unit": "celsius" }, "name": "Front left tire temperature"}
+    {"id": "DURANGO_TT_FL", "path": "Tires", "fmt": {"bix": 8, "len": 8, "max": 205,    "min": -50,               "add": -50, "nullmin": 0, "unit": "celsius" }, "name": "Front left tire temperature", "suggestedMetric": "frontLeftTireTemperature"}
   ]},
 { "hdr": "740", "rax": "4C0", "fcm1": true, "cmd": {"22": "A0F2"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2019, 2020], "from": 2027 },
   "signals": [
     {"id": "DURANGO_TP_FR", "path": "Tires", "fmt": {          "len": 8, "max": 101.49,             "mul": 0.398,             "nullmin": 0, "unit": "psi"     }, "name": "Front right tire pressure",    "suggestedMetric": "frontRightTirePressure"},
-    {"id": "DURANGO_TT_FR", "path": "Tires", "fmt": {"bix": 8, "len": 8, "max": 205,    "min": -50,               "add": -50, "nullmin": 0, "unit": "celsius" }, "name": "Front right tire temperature"}
+    {"id": "DURANGO_TT_FR", "path": "Tires", "fmt": {"bix": 8, "len": 8, "max": 205,    "min": -50,               "add": -50, "nullmin": 0, "unit": "celsius" }, "name": "Front right tire temperature", "suggestedMetric": "frontRightTireTemperature"}
   ]},
 { "hdr": "740", "rax": "4C0", "fcm1": true, "cmd": {"22": "A0F3"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2019, 2020], "from": 2027 },
   "signals": [
     {"id": "DURANGO_TP_RR", "path": "Tires", "fmt": {          "len": 8, "max": 101.49,             "mul": 0.398,             "nullmin": 0, "unit": "psi"     }, "name": "Rear right tire pressure",    "suggestedMetric": "rearRightTirePressure"},
-    {"id": "DURANGO_TT_RR", "path": "Tires", "fmt": {"bix": 8, "len": 8, "max": 205,    "min": -50,               "add": -50, "nullmin": 0, "unit": "celsius" }, "name": "Rear right tire temperature"}
+    {"id": "DURANGO_TT_RR", "path": "Tires", "fmt": {"bix": 8, "len": 8, "max": 205,    "min": -50,               "add": -50, "nullmin": 0, "unit": "celsius" }, "name": "Rear right tire temperature", "suggestedMetric": "rearRightTireTemperature"}
   ]},
 { "hdr": "740", "rax": "4C0", "fcm1": true, "cmd": {"22": "A0F4"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2019, 2020], "from": 2027 },
   "signals": [
     {"id": "DURANGO_TP_RL", "path": "Tires", "fmt": {          "len": 8, "max": 101.49,             "mul": 0.398,             "nullmin": 0, "unit": "psi"     }, "name": "Rear left tire pressure",    "suggestedMetric": "rearLeftTirePressure"},
-    {"id": "DURANGO_TT_RL", "path": "Tires", "fmt": {"bix": 8, "len": 8, "max": 205,    "min": -50,               "add": -50, "nullmin": 0, "unit": "celsius" }, "name": "Rear left tire temperature"}
+    {"id": "DURANGO_TT_RL", "path": "Tires", "fmt": {"bix": 8, "len": 8, "max": 205,    "min": -50,               "add": -50, "nullmin": 0, "unit": "celsius" }, "name": "Rear left tire temperature", "suggestedMetric": "rearLeftTireTemperature"}
   ]},
 { "hdr": "763", "rax": "4E3", "fcm1": true, "cmd": {"22": "032D"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2019, 2020], "from": 2027 },
   "signals": [
@@ -216,7 +216,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1935"}, "freq": 5,
   "signals": [
-    {"id": "DURANGO_IAT_1935", "path": "Engine", "fmt": { "len": 16, "max": 65495, "min": -40, "add": -40, "unit": "fahrenheit" }, "name": "Intake manifold air temperature"}
+    {"id": "DURANGO_IAT_1935", "path": "Engine", "fmt": { "len": 16, "max": 65495, "min": -40, "add": -40, "unit": "fahrenheit" }, "name": "Intake manifold air temperature", "suggestedMetric": "intakeAirTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2007"}, "freq": 3600,
   "signals": [
@@ -224,7 +224,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "70B8"}, "freq": 5,
   "signals": [
-    {"id": "DURANGO_IAT_70B8", "path": "Engine", "fmt": { "len": 16, "max": 1260.2976, "min": -40, "mul": 0.0198412698, "add": -40, "unit": "celsius" }, "name": "Intake manifold air temperature"}
+    {"id": "DURANGO_IAT_70B8", "path": "Engine", "fmt": { "len": 16, "max": 1260.2976, "min": -40, "mul": 0.0198412698, "add": -40, "unit": "celsius" }, "name": "Intake manifold air temperature", "suggestedMetric": "intakeAirTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "B010"}, "freq": 5,
   "signals": [
@@ -244,7 +244,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "fcm1": true, "dbg": true, "cmd": {"21": "18"}, "freq": 1,
   "signals": [
-    {"id": "DURANGO_ATF_T_3RDGEN", "path": "Engine", "fmt": { "len": 16, "max": 983.9843, "min": -40, "div": 64, "add": -40, "unit": "fahrenheit" }, "name": "Automatic transmission fluid temperature"}
+    {"id": "DURANGO_ATF_T_3RDGEN", "path": "Engine", "fmt": { "len": 16, "max": 983.9843, "min": -40, "div": 64, "add": -40, "unit": "fahrenheit" }, "name": "Automatic transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"21": "30"}, "freq": 5,
   "signals": [
@@ -252,11 +252,11 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"21": "3A"}, "freq": 5,
   "signals": [
-    {"id": "DURANGO_TRANS_SUMP_T_7E1", "path": "Transmission", "fmt": {"bix": 72, "len": 16, "max": 1023, "div": 64, "unit": "fahrenheit" }, "name": "Transmission sump temperature"}
+    {"id": "DURANGO_TRANS_SUMP_T_7E1", "path": "Transmission", "fmt": {"bix": 72, "len": 16, "max": 1023, "div": 64, "unit": "fahrenheit" }, "name": "Transmission sump temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "fcm1": true, "dbg": true, "cmd": {"21": "5C"}, "freq": 1,
   "signals": [
-    {"id": "DURANGO_ATF_T_3RDGEN_V2", "path": "Engine", "fmt": {"bix": 32, "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Automatic transmission fluid temperature"}
+    {"id": "DURANGO_ATF_T_3RDGEN_V2", "path": "Engine", "fmt": {"bix": 32, "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Automatic transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"21": "72"}, "freq": 5,
   "signals": [
@@ -264,7 +264,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "04FE"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2019, 2020], "from": 2027 },
   "signals": [
-    {"id": "DURANGO_ATF_T", "path": "Transmission", "fmt": { "len": 8, "max": 300, "min": -30, "mul": 1.8, "add": -40, "unit": "fahrenheit" }, "name": "Transmission temperature"}
+    {"id": "DURANGO_ATF_T", "path": "Transmission", "fmt": { "len": 8, "max": 300, "min": -30, "mul": 1.8, "add": -40, "unit": "fahrenheit" }, "name": "Transmission temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "08DF"}, "freq": 5,
   "signals": [
@@ -280,7 +280,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "5043"}, "freq": 5, "dbgfilter": { "to": 2016, "years": [2019, 2020, 2021], "from": 2025 },
   "signals": [
-    {"id": "DURANGO_ATF_T_7E1", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature"}
+    {"id": "DURANGO_ATF_T_7E1", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "fcm1": true, "cmd": {"22": "5503"}, "freq": 0.25, "dbgfilter": { "to": 2016, "years": [2019, 2020], "from": 2027 },
   "signals": [
