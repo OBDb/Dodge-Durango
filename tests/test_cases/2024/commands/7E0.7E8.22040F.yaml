@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22040F
+test_cases:
+- expected_values:
+    DURANGO_FLI_7E0: 25.596
+  response: 7E80562040F002D
+- expected_values:
+    DURANGO_FLI_7E0: 26.1648
+  response: 7E80562040F002E
+- expected_values:
+    DURANGO_FLI_7E0: 35.2656
+  response: 7E80562040F003E
+- expected_values:
+    DURANGO_FLI_7E0: 43.7976
+  response: 7E80562040F004D
+- expected_values:
+    DURANGO_FLI_7E0: 65.9808
+  response: 7E80562040F0074
+- expected_values:
+    DURANGO_FLI_7E0: 70.5312
+  response: 7E80562040F007C
