@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22114B
+test_cases:
+- expected_values:
+    DURANGO_ACCEL_PEDAL_POS: 8.62745
+  response: 7E80462114B16
+- expected_values:
+    DURANGO_ACCEL_PEDAL_POS: 15.29412
+  response: 7E80462114B27
+- expected_values:
+    DURANGO_ACCEL_PEDAL_POS: 20.39216
+  response: 7E80462114B34
+- expected_values:
+    DURANGO_ACCEL_PEDAL_POS: 21.56863
+  response: 7E80462114B37
+- expected_values:
+    DURANGO_ACCEL_PEDAL_POS: 27.05882
+  response: 7E80462114B45
