@@ -17,7 +17,7 @@ test_cases:
     DURANGO_TT_RL: 19
   response: |-
     4C0100862A0F45B4501
-    4C02183DCA0F45B4501
+    4C02182DCA0F45B4501
 - expected_values:
     DURANGO_TP_RL: 37.81
     DURANGO_TT_RL: 26
