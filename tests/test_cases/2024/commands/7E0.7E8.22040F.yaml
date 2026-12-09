@@ -13,8 +13,20 @@ test_cases:
     DURANGO_FLI_7E0: 43.7976
   response: 7E80562040F004D
 - expected_values:
+    DURANGO_FLI_7E0: 57.4488
+  response: 7E80562040F0065
+- expected_values:
     DURANGO_FLI_7E0: 65.9808
   response: 7E80562040F0074
 - expected_values:
     DURANGO_FLI_7E0: 70.5312
   response: 7E80562040F007C
+- expected_values:
+    DURANGO_FLI_7E0: 73.944
+  response: 7E80562040F0082
+- expected_values:
+    DURANGO_FLI_7E0: 79.632
+  response: 7E80562040F008C
+- expected_values:
+    DURANGO_FLI_7E0: 89.3016
+  response: 7E80562040F009D
