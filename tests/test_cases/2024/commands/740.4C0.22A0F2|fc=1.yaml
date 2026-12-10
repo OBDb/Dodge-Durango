@@ -37,6 +37,12 @@ test_cases:
     4C0100862A0F2583C11
     4C02102DCA0F2583C11
 - expected_values:
+    DURANGO_TP_FR: 35.024
+    DURANGO_TT_FR: 14
+  response: |-
+    4C0100862A0F258400B
+    4C0210BDDA0F258400B
+- expected_values:
     DURANGO_TP_FR: 35.422
     DURANGO_TT_FR: 15
   response: |-
