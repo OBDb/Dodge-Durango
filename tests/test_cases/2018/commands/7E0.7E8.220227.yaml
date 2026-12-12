@@ -1,6 +1,18 @@
 command_id: 7E0.7E8.220227
 test_cases:
 - expected_values:
+    DURANGO_FLI_INPUT: 62.7451
+  response: 7E804620227A0
+- expected_values:
+    DURANGO_FLI_INPUT: 63.13725
+  response: 7E804620227A1
+- expected_values:
+    DURANGO_FLI_INPUT: 63.52941
+  response: 7E804620227A2
+- expected_values:
+    DURANGO_FLI_INPUT: 64.31373
+  response: 7E804620227A4
+- expected_values:
     DURANGO_FLI_INPUT: 75.68627
   response: 7E804620227C1
 - expected_values:
