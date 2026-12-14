@@ -38,12 +38,6 @@ test_cases:
     4C021C3DCA0F2583E30
 - expected_values:
     DURANGO_TP_FR: 35.024
-    DURANGO_TT_FR: 13
-  response: |-
-    4C0100862A0F2583FBA
-    4C0210BDFA0F2583FBA
-- expected_values:
-    DURANGO_TP_FR: 35.024
     DURANGO_TT_FR: 14
   response: |-
     4C0100862A0F258400E
@@ -66,3 +60,15 @@ test_cases:
   response: |-
     4C0100862A0F25E490A
     4C021C3DCA0F25E490A
+- expected_values:
+    DURANGO_TP_FR: 37.412
+    DURANGO_TT_FR: 29
+  response: |-
+    4C0100862A0F25E4FF9
+    4C0210ADFA0F25E4FF9
+- expected_values:
+    DURANGO_TP_FR: 38.606
+    DURANGO_TT_FR: 29
+  response: |-
+    4C0100862A0F2614F18
+    4C0210BDFA0F2614F18
