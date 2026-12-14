@@ -4,5 +4,11 @@ test_cases:
     DURANGO_ACCEL_PEDAL_POS: 8.62745
   response: 7E80462114B16
 - expected_values:
+    DURANGO_ACCEL_PEDAL_POS: 10.19608
+  response: 7E80462114B1A
+- expected_values:
+    DURANGO_ACCEL_PEDAL_POS: 20
+  response: 7E80462114B33
+- expected_values:
     DURANGO_ACCEL_PEDAL_POS: 25.09804
   response: 7E80462114B40
