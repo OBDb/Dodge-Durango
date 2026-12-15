@@ -1,29 +1,29 @@
 command_id: 740.4C0.22A0F2|fc=1
 test_cases:
 - expected_values:
-    DURANGO_TP_FR: 33.432
+    DURANGO_TP_FR: 33.034
     DURANGO_TT_FR: 1
   response: |-
-    4C0100862A0F254333D
-    4C0210BDDA0F254333D
+    4C0100862A0F2533335
+    4C0210BDDA0F2533335
+- expected_values:
+    DURANGO_TP_FR: 33.034
+    DURANGO_TT_FR: 1
+  response: |-
+    4C0100862A0F2533359
+    4C0210BDFA0F2533359
+- expected_values:
+    DURANGO_TP_FR: 33.034
+    DURANGO_TT_FR: 1
+  response: |-
+    4C0100862A0F25333FF
+    4C0210ADDA0F25333FF
 - expected_values:
     DURANGO_TP_FR: 33.432
     DURANGO_TT_FR: 1
   response: |-
     4C0100862A0F2543340
     4C0210BDCA0F2543340
-- expected_values:
-    DURANGO_TP_FR: 33.432
-    DURANGO_TT_FR: 1
-  response: |-
-    4C0100862A0F2543343
-    4C0210BDFA0F2543343
-- expected_values:
-    DURANGO_TP_FR: 33.432
-    DURANGO_TT_FR: 4
-  response: |-
-    4C0100862A0F25436FF
-    4C0210BDEA0F25436FF
 - expected_values:
     DURANGO_TP_FR: 34.228
     DURANGO_TT_FR: 12
