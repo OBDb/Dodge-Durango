@@ -1,17 +1,16 @@
 command_id: 740.4C0.22A0F4|fc=1
 test_cases:
 - expected_values:
+    DURANGO_TP_RL: 35.024
+  response: |-
+    4C0100862A0F458324E
+    4C0210BDDA0F458324E
+- expected_values:
     DURANGO_TP_RL: 35.82
     DURANGO_TT_RL: 2
   response: |-
     4C0100862A0F45A3420
     4C0210BDCA0F45A3420
-- expected_values:
-    DURANGO_TP_RL: 36.218
-    DURANGO_TT_RL: 1
-  response: |-
-    4C0100862A0F45B333D
-    4C0210BDDA0F45B333D
 - expected_values:
     DURANGO_TP_RL: 36.218
     DURANGO_TT_RL: 1
