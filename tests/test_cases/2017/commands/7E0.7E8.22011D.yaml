@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22011D
+test_cases:
+- expected_values:
+    DURANGO_ECT: 53
+  response: 7E80462011D75
+- expected_values:
+    DURANGO_ECT: 56
+  response: 7E80462011D78
