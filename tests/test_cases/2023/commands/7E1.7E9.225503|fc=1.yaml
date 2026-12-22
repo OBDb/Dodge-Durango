@@ -22,6 +22,9 @@ test_cases:
     DURANGO_GEAR: '7'
   response: '7E90462550307'
 - expected_values:
+    DURANGO_GEAR: '8'
+  response: '7E90462550308'
+- expected_values:
     DURANGO_GEAR: REVERSE
   response: 7E9046255030B
 - expected_values:
